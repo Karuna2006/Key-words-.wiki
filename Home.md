@@ -35,3 +35,6 @@
 **Virtualization**: The creation of virtual versions of resources, such as servers or storage devices, to improve efficiency and flexibility.
 
 **Distributed Systems**: Systems that run on multiple computers but appear as a single coherent system to users.
+
+
+**Network**
