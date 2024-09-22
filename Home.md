@@ -1,3 +1,5 @@
+**Computation**: Computation refers to the process of performing mathematical calculations or processing data using a set of rules, typically executed by a computer. It can involve anything from basic arithmetic to complex algorithms, simulations, or data processing. Computation is fundamental in fields like computer science, mathematics, engineering, and artificial intelligence. In a broader sense, computation can also refer to the systematic transformation of information based on a specific input to produce an output, which may involve logical reasoning, decision-making, or solving problems.
+
 **Algorithm**: A step-by-step procedure for solving a problem or performing a task.
 
 **Data Structure**: A way to organize and store data for efficient access and modification (e.g., arrays, linked lists, trees).
@@ -37,4 +39,24 @@
 **Distributed Systems**: Systems that run on multiple computers but appear as a single coherent system to users.
 
 
-**Network**
+**Network**:A network is a system of interconnected components or entities that communicate and exchange data or resources. In various contexts, it can refer to:
+1. _Computer Networks_: A group of computers and devices linked together to share resources and information, like the Internet, local area networks (LANs), or wide area networks (WANs).
+
+2. _Social Networks_: A structure of individuals or organizations connected by social relationships, such as friendships or professional associations.
+
+3. _Telecommunication Networks_: Systems that allow communication between devices, such as telephone networks or mobile networks.
+
+In general, a network facilitates interaction, communication, or the sharing of resources between its members.
+
+
+**RISC-V**: RISC-V is an open-standard, Reduced Instruction Set Computer (RISC) architecture. It provides a simple, modular, and extensible instruction set that allows for flexibility and customization. Unlike proprietary architectures (like ARM or x86), RISC-V is free to use, making it popular for both academic research and commercial use in hardware development.
+
+Key Features:
+Open-source: Free and open for anyone to implement or modify.
+
+Modular: Developers can customize it by adding or removing extensions based on needs.
+
+Simplicity: Designed with a minimalistic instruction set, making it efficient and easy to implement.
+
+Scalability: Used in various applications, from embedded systems to high-performance computing.
+
